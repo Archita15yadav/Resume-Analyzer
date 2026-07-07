@@ -21,10 +21,10 @@ Resume Analyser lets a user input their resume content and receive instant feedb
 
 ## Project Structure
 Resume-Analyser-
- index.html      # Main HTML structure
- style.css        # Styling
- script.js         # Analysis logic and DOM interactions
- README.md         # Project documentation
+ - index.html      # Main HTML structure
+ - style.css        # Styling
+ - script.js         # Analysis logic and DOM interactions
+ - README.md         # Project documentation
 
 ## Getting Started
 
