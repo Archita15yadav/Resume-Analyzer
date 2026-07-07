@@ -11,20 +11,20 @@ Resume Analyser lets a user input their resume content and receive instant feedb
 - Clean, responsive UI built with HTML and CSS
 - Client-side resume analysis logic powered by JavaScript
 - Instant feedback with no backend or server dependency
-- Fully self-contained — runs directly in the browser
+- Fully self-contained - runs directly in the browser
 
 ## Tech Stack
 
-- **HTML5** — structure and content
-- **CSS3** — styling and layout
-- **JavaScript (Vanilla)** — DOM manipulation and analysis logic
+- **HTML5** - structure and content
+- **CSS3** - styling and layout
+- **JavaScript (Vanilla)** - DOM manipulation and analysis logic
 
 ## Project Structure
-Resume-Analyser/
-├── index.html      # Main HTML structure
-├── style.css        # Styling
-├── script.js         # Analysis logic and DOM interactions
-└── README.md         # Project documentation
+Resume-Analyser-
+ index.html      # Main HTML structure
+ style.css        # Styling
+ script.js         # Analysis logic and DOM interactions
+ README.md         # Project documentation
 
 ## Getting Started
 
