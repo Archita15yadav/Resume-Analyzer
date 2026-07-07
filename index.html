@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>AI Resume Analyzer</title>
+</head>
+<body>
+    <div class="container">
+
+        <div class="hero">
+            <h1>🚀AI Resume Analyzer</h1>
+            <p>
+                Upload your resume and receive ATS score,
+                skill insights, missing keywords, and 
+                personlized improvement suggestions.
+            </p>
+        </div>
+
+        <div class="card upload-card">
+            <div class="upload-zone" id="dropzone">
+                <div class="upload-icon">📃</div>
+                <h3>Drop your resume here</h3>
+                <p>PDF or DOCX. Maximum 5MB</p>
+
+                <div class="file-badge"></div>
+            </div>
+            <div class="form-section">
+                <label>Target Job Role</label>
+                <input type="text" placeholder="Senior Full Stack Developer">
+            </div>
+            <button class="analyze-btn">
+                ✨ Analyze resume
+            </button>
+        </div>
+
+        <div class="card score-card">
+            <div class="score-circle">
+                <div class="score-inner">
+                    <h2>0</h2>
+                    <span>/100</span>
+                </div>
+            </div>
+
+            <div class="score-content">
+                <h3>Excellent ATS Compatibility</h3>
+
+                <p>
+                    Upload a resume and click "Analyze resume" to see your score.
+                </p>
+
+                <div class="grade">
+                    Grade -
+                </div>
+            </div>
+        </div>
+
+        <div class="card preview">
+            <div class="section-title">
+                Resume Preview
+            </div>
+
+            <div class="preview-box">
+                Resume Preview Area
+            </div>
+        </div>
+        <div class="grid">
+            <div class="card section-card">
+                <div class="section-title">
+                    Detected Skills
+                </div>
+
+                <div class="tags">
+                </div>
+            </div>
+            <div class="card section-card">
+                <div class="section-title">
+                    Missing Skills
+                </div>
+
+                <div class="tags">
+                </div>
+            </div>
+        </div>
+
+        <div class="card section-card" style="margin-top:25px">
+
+            <div class="section-title">
+                ATS Compatibility
+            </div>
+
+            <div class="ats-item">
+                <span>Keyword Match</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:0%"></div>
+                </div>
+            </div>
+
+           <div class="ats-item">
+                 <span>Formatting</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:0%"></div>
+                </div>
+            </div>
+
+            <div class="ats-item">
+                <span>Section Structure</span>
+                <div class="progress">
+                    <div class="progress-bar" style="width:0%"></div>
+                </div>
+            </div>
+        </div>
+        <div class="card section-card" style="margin-top:25px">
+            <div class="section-title">
+                Recommendations
+            </div>
+
+            <button class="download-btn">
+                ⬇️ Download Report
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
